@@ -66,9 +66,9 @@ export default function App() {
       return;
     }
 
-    const selectedDay = t(details.day);
-    const selectedTime = t(details.time);
-    const selectedPlace = t(details.place);
+    const selectedDay = dateOptions.days.find((option) => option.key === details.day)?.label || details.day;
+    const selectedTime = dateOptions.times.find((option) => option.key === details.time)?.label || details.time;
+    const selectedPlace = dateOptions.places.find((option) => option.key === details.place)?.label || details.place;
     const message = t("whatsappMessage", {
       day: selectedDay,
       time: selectedTime,
