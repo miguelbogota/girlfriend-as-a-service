@@ -36,7 +36,7 @@ const translations = {
     noModalClose: "Fine, I will behave",
     gifAlt: "A dramatic refusal meme",
     whatsappMessage:
-      "I accept this very serious survey. Date details: {day}, {time}, {place}.",
+      "I decided to ignore all the red flags and say yes.\n\nDate package selected:\n- {place}\n- {day}\n- {time}\n\nSee you there, future boyfriend.",
   },
   es: {
     metaTitle: "Encuesta Seria",
@@ -68,7 +68,7 @@ const translations = {
     noModalClose: "Está bien, me porto bien",
     gifAlt: "Un meme dramático de rechazo",
     whatsappMessage:
-      "Acepto esta encuesta muy seria. Detalles de la cita: {day}, {time}, {place}.",
+      "Decidí ignorar todas las red flags y decir que sí.\n\nPaquete de cita seleccionado:\n- {place}\n- {day}\n- {time}\n\nNos vemos ahí, futuro novio.",
   },
   it: {
     metaTitle: "Sondaggio Serio",
@@ -100,7 +100,7 @@ const translations = {
     noModalClose: "Va bene, mi comporto bene",
     gifAlt: "Un meme drammatico di rifiuto",
     whatsappMessage:
-      "Accetto questo sondaggio molto serio. Dettagli dell'appuntamento: {day}, {time}, {place}.",
+      "Ho deciso di ignorare tutte le red flags e dire di sì.\n\nPacchetto appuntamento selezionato:\n- {place}\n- {day}\n- {time}\n\nCi vediamo lì, futuro fidanzato.",
   },
   fr: {
     metaTitle: "Sondage Sérieux",
@@ -132,7 +132,7 @@ const translations = {
     noModalClose: "D'accord, je me tiens bien",
     gifAlt: "Un meme dramatique de refus",
     whatsappMessage:
-      "J'accepte ce sondage très sérieux. Détails du rendez-vous : {day}, {time}, {place}.",
+      "J’ai décidé d’ignorer tous les red flags et de dire oui.\n\nFormule rendez-vous sélectionnée :\n- {place}\n- {day}\n- {time}\n\nÀ bientôt, futur petit ami.",
   },
 };
 
